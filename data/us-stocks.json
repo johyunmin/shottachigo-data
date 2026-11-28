@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-11-28T01:33:45.475Z",
-  "count": 13273,
+  "fetchedAt": "2026-11-28T23:52:11.793Z",
+  "count": 13271,
   "stocks": [
     {
       "ticker": "AAAP",
@@ -34443,6 +34443,12 @@
       "isEtf": true
     },
     {
+      "ticker": "AFLR",
+      "name": "Aligned Pathway Flourishing ETF",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
       "ticker": "AFMC",
       "name": "First Trust Active Factor Mid Cap ETF",
       "market": "NYSE",
@@ -39045,12 +39051,6 @@
       "isEtf": true
     },
     {
-      "ticker": "BOW",
-      "name": "Bowhead Specialty Holdings Inc.",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
       "ticker": "BOX",
       "name": "Box, Inc. Class A",
       "market": "NYSE",
@@ -42934,7 +42934,7 @@
     },
     {
       "ticker": "CWT",
-      "name": "California Water Service Group",
+      "name": "Watermark Utilities",
       "market": "NYSE",
       "isEtf": false
     },
@@ -45001,12 +45001,6 @@
       "name": "U.S. Defense ETF",
       "market": "NYSE",
       "isEtf": true
-    },
-    {
-      "ticker": "DV",
-      "name": "DoubleVerify Holdings, Inc.",
-      "market": "NYSE",
-      "isEtf": false
     },
     {
       "ticker": "DVA",
@@ -61330,7 +61324,7 @@
     },
     {
       "ticker": "NCA",
-      "name": "Nuveen California Municipal Value Fund",
+      "name": "Nuveen California Municipal Income Fund",
       "market": "NYSE",
       "isEtf": false
     },
@@ -61990,7 +61984,7 @@
     },
     {
       "ticker": "NNY",
-      "name": "Nuveen New York Municipal Value Fund",
+      "name": "Nuveen New York Municipal Income Fund",
       "market": "NYSE",
       "isEtf": false
     },
@@ -71029,12 +71023,6 @@
       "name": "Soulpower Acquisition Corporation Units, each consisting of one Class A ordinary share and one right",
       "market": "NYSE",
       "isEtf": false
-    },
-    {
-      "ticker": "SOVF",
-      "name": "Sovereign's Capital Flourish Fund",
-      "market": "NYSE",
-      "isEtf": true
     },
     {
       "ticker": "SOXL",
