@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-11-30T00:37:01.626Z",
-  "count": 13271,
+  "fetchedAt": "2026-12-01T08:39:17.641Z",
+  "count": 13265,
   "stocks": [
     {
       "ticker": "AAAP",
@@ -2831,12 +2831,6 @@
     {
       "ticker": "ATLC",
       "name": "Atlanticus Holdings Corporation",
-      "market": "NASDAQ",
-      "isEtf": false
-    },
-    {
-      "ticker": "ATLCL",
-      "name": "Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -6053,12 +6047,6 @@
     {
       "ticker": "CDRO",
       "name": "Codere Online Luxembourg, S.A. -",
-      "market": "NASDAQ",
-      "isEtf": false
-    },
-    {
-      "ticker": "CDROW",
-      "name": "Codere Online Luxembourg, S.A. - Warrants",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -10174,7 +10162,7 @@
     },
     {
       "ticker": "EVRL",
-      "name": "Everli Global Holdings -",
+      "name": "Everli Global Holdings - Class A",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -13849,12 +13837,6 @@
       "name": "HF Foods Group Inc.",
       "market": "NASDAQ",
       "isEtf": false
-    },
-    {
-      "ticker": "HFSP",
-      "name": "TradersAI Large Cap Equity & Cash ETF",
-      "market": "NASDAQ",
-      "isEtf": true
     },
     {
       "ticker": "HFWA",
@@ -22060,7 +22042,7 @@
     },
     {
       "ticker": "OPHI",
-      "name": "CollPlant Biotechnologies Ltd. -",
+      "name": "OptiPhi Computing Ltd. -",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -22757,12 +22739,6 @@
     {
       "ticker": "PBHC",
       "name": "Pathfinder Bancorp, Inc.",
-      "market": "NASDAQ",
-      "isEtf": false
-    },
-    {
-      "ticker": "PBK",
-      "name": "PowerBank Corporation",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -23729,6 +23705,12 @@
     {
       "ticker": "POOL",
       "name": "Pool Corporation",
+      "market": "NASDAQ",
+      "isEtf": false
+    },
+    {
+      "ticker": "POWB",
+      "name": "PowerBank Corporation",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -48718,7 +48700,7 @@
     },
     {
       "ticker": "FLQL",
-      "name": "Franklin U.S. Large Cap Multifactor Index ETF",
+      "name": "Franklin Core U.S. Enhanced Equity ETF",
       "market": "NYSE",
       "isEtf": true
     },
@@ -53207,12 +53189,6 @@
     {
       "ticker": "HZN",
       "name": "Bright Horizon Energy Corporation",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
-      "ticker": "HZO",
-      "name": "MarineMax, Inc.  (FL)",
       "market": "NYSE",
       "isEtf": false
     },
@@ -75793,18 +75769,6 @@
       "name": "VegaShares US Equity Autocallable Income ETF",
       "market": "NYSE",
       "isEtf": true
-    },
-    {
-      "ticker": "VAL",
-      "name": "Valaris Limited Common Shares",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
-      "ticker": "VAL.W",
-      "name": "Valaris Limited Warrants",
-      "market": "NYSE",
-      "isEtf": false
     },
     {
       "ticker": "VALE",
