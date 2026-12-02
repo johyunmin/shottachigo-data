@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-01T08:39:17.641Z",
-  "count": 13265,
+  "fetchedAt": "2026-12-02T15:14:22.505Z",
+  "count": 13269,
   "stocks": [
     {
       "ticker": "AAAP",
@@ -963,6 +963,12 @@
       "isEtf": true
     },
     {
+      "ticker": "AGII",
+      "name": "REX AI Growth & Income ETF",
+      "market": "NASDAQ",
+      "isEtf": true
+    },
+    {
       "ticker": "AGIO",
       "name": "Agios Pharmaceuticals, Inc.",
       "market": "NASDAQ",
@@ -1067,6 +1073,12 @@
     {
       "ticker": "AGRZ",
       "name": "Agroz Inc. -",
+      "market": "NASDAQ",
+      "isEtf": false
+    },
+    {
+      "ticker": "AGXI",
+      "name": "Ace Green Holdings, Inc.",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -6303,6 +6315,12 @@
       "isEtf": false
     },
     {
+      "ticker": "CGII",
+      "name": "REX Crypto Growth & Income ETF",
+      "market": "NASDAQ",
+      "isEtf": true
+    },
+    {
       "ticker": "CGNT",
       "name": "Cognyte Software Ltd. -",
       "market": "NASDAQ",
@@ -7523,12 +7541,6 @@
     {
       "ticker": "CRMN",
       "name": "Skyline Builders Group Holding Limited -",
-      "market": "NASDAQ",
-      "isEtf": false
-    },
-    {
-      "ticker": "CRMT",
-      "name": "America's Car-Mart, Inc.",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -8879,12 +8891,6 @@
     {
       "ticker": "DSGN",
       "name": "Design Therapeutics, Inc.",
-      "market": "NASDAQ",
-      "isEtf": false
-    },
-    {
-      "ticker": "DSGR",
-      "name": "Distribution Solutions Group, Inc.",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -11049,6 +11055,12 @@
       "isEtf": false
     },
     {
+      "ticker": "FII",
+      "name": "REX FANG & Innovation Growth & Income ETF",
+      "market": "NASDAQ",
+      "isEtf": true
+    },
+    {
       "ticker": "FIMU",
       "name": "Fidelity Intermediate Municipal Income ETF",
       "market": "NASDAQ",
@@ -13049,12 +13061,6 @@
     {
       "ticker": "GRAB",
       "name": "Grab Holdings Limited -",
-      "market": "NASDAQ",
-      "isEtf": false
-    },
-    {
-      "ticker": "GRABW",
-      "name": "Grab Holdings Limited - Warrant",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -20337,6 +20343,12 @@
       "isEtf": false
     },
     {
+      "ticker": "NDII",
+      "name": "REX Nasdaq-100 Growth & Income ETF",
+      "market": "NASDAQ",
+      "isEtf": true
+    },
+    {
       "ticker": "NDLS",
       "name": "Noodles & Company - Class A",
       "market": "NASDAQ",
@@ -20681,6 +20693,12 @@
     {
       "ticker": "NKTX",
       "name": "Nkarta, Inc.",
+      "market": "NASDAQ",
+      "isEtf": false
+    },
+    {
+      "ticker": "NLST",
+      "name": "Netlist, Inc.",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -24093,12 +24111,6 @@
       "isEtf": false
     },
     {
-      "ticker": "PSNL",
-      "name": "Personalis, Inc.",
-      "market": "NASDAQ",
-      "isEtf": false
-    },
-    {
       "ticker": "PSNY",
       "name": "Polestar Automotive Holding UK Limited - Class A ADS",
       "market": "NASDAQ",
@@ -24983,6 +24995,12 @@
     {
       "ticker": "RACD",
       "name": "Research Alliance Corporation IV -",
+      "market": "NASDAQ",
+      "isEtf": false
+    },
+    {
+      "ticker": "RACV",
+      "name": "Research Alliance Corporation V -",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -34311,12 +34329,6 @@
       "isEtf": false
     },
     {
-      "ticker": "AES",
-      "name": "The AES Corporation",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
       "ticker": "AESB",
       "name": "Harbor AlphaEdge Small Cap Core ETF",
       "market": "NYSE",
@@ -42051,6 +42063,12 @@
       "isEtf": true
     },
     {
+      "ticker": "CPQL",
+      "name": "Counterpoint Quantitative Large Equity ETF",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
       "ticker": "CPRA",
       "name": "Calamos Russell 2000 Structured Alt Protection ETF - April",
       "market": "NYSE",
@@ -44091,6 +44109,12 @@
       "isEtf": false
     },
     {
+      "ticker": "DINK",
+      "name": "Roundhill S&P 500 Defensive Income ETF",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
       "ticker": "DINO",
       "name": "HF Sinclair Corporation",
       "market": "NYSE",
@@ -44639,6 +44663,12 @@
     {
       "ticker": "DRES",
       "name": "GMO Domestic Resilience ETF",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
+      "ticker": "DRFT",
+      "name": "The Sector Rotation Long/Short ETF",
       "market": "NYSE",
       "isEtf": true
     },
@@ -51513,6 +51543,12 @@
       "isEtf": true
     },
     {
+      "ticker": "GSEF",
+      "name": "GuideStone Funds Equity Index ETF",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
       "ticker": "GSEP",
       "name": "FT Vest U.S. Equity Moderate Buffer ETF - September",
       "market": "NYSE",
@@ -51533,6 +51569,12 @@
     {
       "ticker": "GSG",
       "name": "iShares GSCI Commodity-Indexed Trust Fund",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
+      "ticker": "GSGF",
+      "name": "GuideStone Funds Growth Equity Index ETF",
       "market": "NYSE",
       "isEtf": true
     },
@@ -51621,8 +51663,20 @@
       "isEtf": true
     },
     {
+      "ticker": "GSVF",
+      "name": "GuideStone Funds Value Equity Index ETF",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
       "ticker": "GSWO",
       "name": "Goldman Sachs ActiveBeta World Equity ETF",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
+      "ticker": "GSXF",
+      "name": "GuideStone Funds International Equity Index ETF",
       "market": "NYSE",
       "isEtf": true
     },
@@ -53479,12 +53533,6 @@
       "name": "International Business Machines Corporation",
       "market": "NYSE",
       "isEtf": false
-    },
-    {
-      "ticker": "IBMO",
-      "name": "iShares iBonds Dec 2026 Term Muni Bond ETF",
-      "market": "NYSE",
-      "isEtf": true
     },
     {
       "ticker": "IBMP",
@@ -56218,7 +56266,7 @@
     },
     {
       "ticker": "JPMB",
-      "name": "JPMorgan USD Emerging Markets Sovereign Bond ETF",
+      "name": "JPMorgan Active USD Emerging Markets Bond ETF",
       "market": "NYSE",
       "isEtf": true
     },
@@ -61593,12 +61641,6 @@
       "isEtf": true
     },
     {
-      "ticker": "NG",
-      "name": "Novagold Resources Inc.",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
       "ticker": "NGG",
       "name": "National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares",
       "market": "NYSE",
@@ -61925,12 +61967,6 @@
     {
       "ticker": "NMZ",
       "name": "Nuveen Municipal High Income Opportunity Fund Common Stock, $0.01 par value, per share",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
-      "ticker": "NMZ.R",
-      "name": "Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026) Rights",
       "market": "NYSE",
       "isEtf": false
     },
@@ -64117,12 +64153,6 @@
       "name": "PGIM S&P 500 Buffer 20 ETF - September",
       "market": "NYSE",
       "isEtf": true
-    },
-    {
-      "ticker": "PBT",
-      "name": "Permian Basin Royalty Trust",
-      "market": "NYSE",
-      "isEtf": false
     },
     {
       "ticker": "PBTP",
@@ -71803,12 +71833,6 @@
       "name": "Stratified LargeCap Index ETF",
       "market": "NYSE",
       "isEtf": true
-    },
-    {
-      "ticker": "SST",
-      "name": "System1, Inc. Class A",
-      "market": "NYSE",
-      "isEtf": false
     },
     {
       "ticker": "SSTK",
