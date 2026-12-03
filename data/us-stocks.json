@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-02T15:14:22.505Z",
-  "count": 13269,
+  "fetchedAt": "2026-12-03T19:49:08.909Z",
+  "count": 13281,
   "stocks": [
     {
       "ticker": "AAAP",
@@ -5439,12 +5439,6 @@
       "isEtf": false
     },
     {
-      "ticker": "BZFDW",
-      "name": "BuzzFeed, Inc. - Warrant",
-      "market": "NASDAQ",
-      "isEtf": false
-    },
-    {
       "ticker": "BZUN",
       "name": "Baozun Inc. - American Depositary Shares",
       "market": "NASDAQ",
@@ -6665,12 +6659,6 @@
     {
       "ticker": "CING",
       "name": "Cingulate Inc.",
-      "market": "NASDAQ",
-      "isEtf": false
-    },
-    {
-      "ticker": "CINGW",
-      "name": "Cingulate Inc. - Warrants",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -9539,6 +9527,18 @@
     {
       "ticker": "ELPW",
       "name": "Elong Power Holding Limited -",
+      "market": "NASDAQ",
+      "isEtf": false
+    },
+    {
+      "ticker": "ELRY",
+      "name": "Elroy Air, Inc.",
+      "market": "NASDAQ",
+      "isEtf": false
+    },
+    {
+      "ticker": "ELRYW",
+      "name": "Elroy Air, Inc. - Warrant",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -15731,24 +15731,6 @@
     {
       "ticker": "IPX",
       "name": "IperionX Limited - American Depositary Share",
-      "market": "NASDAQ",
-      "isEtf": false
-    },
-    {
-      "ticker": "IPXG",
-      "name": "Inection Point Acquisition Corp. VII  -",
-      "market": "NASDAQ",
-      "isEtf": false
-    },
-    {
-      "ticker": "IPXGU",
-      "name": "Inection Point Acquisition Corp. VII  - Unit",
-      "market": "NASDAQ",
-      "isEtf": false
-    },
-    {
-      "ticker": "IPXGW",
-      "name": "Inection Point Acquisition Corp. VII  - Warrant",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -23127,6 +23109,12 @@
       "isEtf": true
     },
     {
+      "ticker": "PFDM",
+      "name": "Pathfinder Disciplined Midcap Equity ETF",
+      "market": "NASDAQ",
+      "isEtf": true
+    },
+    {
       "ticker": "PFF",
       "name": "iShares Preferred and Income Securities ETF",
       "market": "NASDAQ",
@@ -23309,12 +23297,6 @@
     {
       "ticker": "PIII",
       "name": "P3 Health Partners Inc. - Class A",
-      "market": "NASDAQ",
-      "isEtf": false
-    },
-    {
-      "ticker": "PIIIW",
-      "name": "P3 Health Partners Inc. - Warrant",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -27357,12 +27339,6 @@
       "isEtf": false
     },
     {
-      "ticker": "SLE",
-      "name": "Super League Enterprise, Inc.",
-      "market": "NASDAQ",
-      "isEtf": false
-    },
-    {
       "ticker": "SLGB",
       "name": "Smart Logistics Global Limited -",
       "market": "NASDAQ",
@@ -28491,6 +28467,12 @@
       "isEtf": false
     },
     {
+      "ticker": "SUPA",
+      "name": "Superplanet, Inc.",
+      "market": "NASDAQ",
+      "isEtf": false
+    },
+    {
       "ticker": "SUPN",
       "name": "Supernus, Inc.",
       "market": "NASDAQ",
@@ -29165,12 +29147,6 @@
     {
       "ticker": "TEAM",
       "name": "Atlassian Corporation  - Class A",
-      "market": "NASDAQ",
-      "isEtf": false
-    },
-    {
-      "ticker": "TECH",
-      "name": "Bio-Techne Corp",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -32973,6 +32949,12 @@
       "isEtf": false
     },
     {
+      "ticker": "XPU",
+      "name": "KICK CPU Index ETF",
+      "market": "NASDAQ",
+      "isEtf": true
+    },
+    {
       "ticker": "XQQI",
       "name": "NEOS Boosted Nasdaq-100 High Income ETF",
       "market": "NASDAQ",
@@ -34249,6 +34231,12 @@
       "name": "Adams Diversified Equity Fund Inc.",
       "market": "NYSE",
       "isEtf": false
+    },
+    {
+      "ticker": "AECO",
+      "name": "Wedbush Analog Economy ETF",
+      "market": "NYSE",
+      "isEtf": true
     },
     {
       "ticker": "AEE",
@@ -38836,7 +38824,7 @@
     },
     {
       "ticker": "BN",
-      "name": "Brookfield Corporation Class A Limited Voting Shares",
+      "name": "Brookfield Corporation Ltd. Class A Limited Voting Shares",
       "market": "NYSE",
       "isEtf": false
     },
@@ -38939,12 +38927,6 @@
     {
       "ticker": "BNS",
       "name": "Bank Nova Scotia Halifax Pfd 3",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
-      "ticker": "BNT",
-      "name": "Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares",
       "market": "NYSE",
       "isEtf": false
     },
@@ -42063,6 +42045,12 @@
       "isEtf": true
     },
     {
+      "ticker": "CPQI",
+      "name": "Counterpoint Quantitative International Equity ETF",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
       "ticker": "CPQL",
       "name": "Counterpoint Quantitative Large Equity ETF",
       "market": "NYSE",
@@ -43385,6 +43373,12 @@
     {
       "ticker": "DDNQ",
       "name": "Innovator Growth-100 Dual Directional 5 Buffer ETF - Quarterly",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
+      "ticker": "DDRX",
+      "name": "Themes Memory ETF",
       "market": "NYSE",
       "isEtf": true
     },
@@ -47629,6 +47623,12 @@
       "name": "First Carolina Financial Services, Inc.",
       "market": "NYSE",
       "isEtf": false
+    },
+    {
+      "ticker": "FCEX",
+      "name": "Tradr 2X Long FCEL Daily ETF",
+      "market": "NYSE",
+      "isEtf": true
     },
     {
       "ticker": "FCF",
@@ -55971,6 +55971,12 @@
       "isEtf": true
     },
     {
+      "ticker": "JIDG",
+      "name": "John Hancock International Dynamic Growth Select ETF",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
       "ticker": "JIG",
       "name": "JPMorgan International Growth ETF",
       "market": "NYSE",
@@ -59223,6 +59229,12 @@
       "isEtf": true
     },
     {
+      "ticker": "MEMT",
+      "name": "Tradr Triple Threat 2X Long Memory Daily ETF",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
       "ticker": "MEMX",
       "name": "Matthews Emerging Markets ex China Active ETF",
       "market": "NYSE",
@@ -59889,6 +59901,12 @@
       "isEtf": true
     },
     {
+      "ticker": "MLRX",
+      "name": "iShares MSCI USA Select Screened ETF",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
       "ticker": "MLSS",
       "name": "Milestone Scientific, Inc.",
       "market": "NYSE",
@@ -60331,6 +60349,12 @@
       "name": "Marti Technologies, Inc.",
       "market": "NYSE",
       "isEtf": false
+    },
+    {
+      "ticker": "MRVQ",
+      "name": "Tradr 2X Short MRVL Daily ETF",
+      "market": "NYSE",
+      "isEtf": true
     },
     {
       "ticker": "MRVX",
@@ -61641,6 +61665,12 @@
       "isEtf": true
     },
     {
+      "ticker": "NG",
+      "name": "NovaGold Corp Voting",
+      "market": "NYSE",
+      "isEtf": false
+    },
+    {
       "ticker": "NGG",
       "name": "National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares",
       "market": "NYSE",
@@ -62608,7 +62638,7 @@
     },
     {
       "ticker": "NVGS",
-      "name": "Navigator Holdings Ltd. Ordinary Shares (Marshall Islands)",
+      "name": "Navigator Gas plc",
       "market": "NYSE",
       "isEtf": false
     },
@@ -62887,6 +62917,12 @@
       "name": "Brookfield Oaktree Holdings, LLC 6.550% Series B Preferred Units",
       "market": "NYSE",
       "isEtf": false
+    },
+    {
+      "ticker": "OAKB",
+      "name": "Oakmark Bond Fund: ETF Class Shares",
+      "market": "NYSE",
+      "isEtf": true
     },
     {
       "ticker": "OAKG",
@@ -63485,6 +63521,12 @@
     {
       "ticker": "OPPG",
       "name": "WisdomTree GeoAlpha Opportunities Fund",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
+      "ticker": "OPTC",
+      "name": "Themes Optical ETF",
       "market": "NYSE",
       "isEtf": true
     },
@@ -64153,6 +64195,12 @@
       "name": "PGIM S&P 500 Buffer 20 ETF - September",
       "market": "NYSE",
       "isEtf": true
+    },
+    {
+      "ticker": "PBT",
+      "name": "PBT Land and Minerals, Inc. Class A",
+      "market": "NYSE",
+      "isEtf": false
     },
     {
       "ticker": "PBTP",
@@ -66905,6 +66953,12 @@
     {
       "ticker": "QUAL",
       "name": "iShares MSCI USA Quality Factor ETF",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
+      "ticker": "QUAT",
+      "name": "Tradr Triple Threat 2X Long Quantum Daily ETF",
       "market": "NYSE",
       "isEtf": true
     },
@@ -71063,6 +71117,12 @@
     {
       "ticker": "SPAL",
       "name": "GraniteShares 2x Long SpaceX Daily ETF",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
+      "ticker": "SPAT",
+      "name": "Tradr Triple Threat 2X Long Space Daily ETF",
       "market": "NYSE",
       "isEtf": true
     },
@@ -76335,6 +76395,12 @@
       "isEtf": false
     },
     {
+      "ticker": "VLOX",
+      "name": "Tradr 2X Long VLO Daily ETF",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
       "ticker": "VLRS",
       "name": "Controladora Vuela Compania de Aviacion, S.A.B. de C.V. American Depositary Shares, each representing ten (10) Ordinary Participation Certificates",
       "market": "NYSE",
@@ -78881,6 +78947,12 @@
     {
       "ticker": "XVAD",
       "name": "FT Vest AMD & Target Income ETF",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
+      "ticker": "XVAI",
+      "name": "FT Vest ANT & Target Income ETF",
       "market": "NYSE",
       "isEtf": true
     },
