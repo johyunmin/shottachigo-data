@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-03T19:49:08.909Z",
-  "count": 13281,
+  "fetchedAt": "2026-12-05T01:13:02.210Z",
+  "count": 13277,
   "stocks": [
     {
       "ticker": "AAAP",
@@ -5901,12 +5901,6 @@
       "isEtf": false
     },
     {
-      "ticker": "CCHH",
-      "name": "CCH Holdings Ltd -",
-      "market": "NASDAQ",
-      "isEtf": false
-    },
-    {
       "ticker": "CCHP",
       "name": "Global X China Semiconductor ETF",
       "market": "NASDAQ",
@@ -7297,12 +7291,6 @@
       "name": "Canterbury Park Holding Corporation",
       "market": "NASDAQ",
       "isEtf": false
-    },
-    {
-      "ticker": "CPHY",
-      "name": "F/m Compoundr High Yield Bond ETF",
-      "market": "NASDAQ",
-      "isEtf": true
     },
     {
       "ticker": "CPIX",
@@ -9424,7 +9412,7 @@
     },
     {
       "ticker": "EHGO",
-      "name": "Eshallgo Inc. -",
+      "name": "Eshallgo International Inc -",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -10503,6 +10491,12 @@
       "isEtf": false
     },
     {
+      "ticker": "FBLLU",
+      "name": "Football Manager SPAC Inc. - Units",
+      "market": "NASDAQ",
+      "isEtf": false
+    },
+    {
       "ticker": "FBNC",
       "name": "First Bancorp",
       "market": "NASDAQ",
@@ -10763,6 +10757,12 @@
     {
       "ticker": "FDUS",
       "name": "Fidus Investment Corporation - Closed End Fund",
+      "market": "NASDAQ",
+      "isEtf": false
+    },
+    {
+      "ticker": "FDVS",
+      "name": "Foodverse Holding Limited -",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -22415,12 +22415,6 @@
     {
       "ticker": "OXLCO",
       "name": "Oxford Lane Capital Corp. - Preferred Stock Shares, 6.00% Series 2029",
-      "market": "NASDAQ",
-      "isEtf": false
-    },
-    {
-      "ticker": "OXLCZ",
-      "name": "Oxford Lane Capital Corp. - 5.00% Notes due 2027",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -37227,12 +37221,6 @@
       "isEtf": false
     },
     {
-      "ticker": "BBAI.W",
-      "name": "BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
       "ticker": "BBAR",
       "name": "Banco BBVA Argentina S.A. ADS",
       "market": "NYSE",
@@ -42011,6 +41999,12 @@
     {
       "ticker": "CPLB",
       "name": "NYLIM MacKay Core Plus Bond ETF",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
+      "ticker": "CPMN",
+      "name": "WisdomTree Efficient Copper Plus Copper Miners Fund",
       "market": "NYSE",
       "isEtf": true
     },
@@ -51285,18 +51279,6 @@
       "isEtf": false
     },
     {
-      "ticker": "GPMT",
-      "name": "Granite Point Mortgage Trust Inc.",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
-      "ticker": "GPMT$A",
-      "name": "Granite Point Mortgage Trust Inc. 7.00% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
       "ticker": "GPN",
       "name": "Global Payments Inc.",
       "market": "NYSE",
@@ -53231,6 +53213,12 @@
     {
       "ticker": "HYTR",
       "name": "Counterpoint High Yield Trend ETF",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
+      "ticker": "HYUG",
+      "name": "Leverage Shares Hyundai Group ETF",
       "market": "NYSE",
       "isEtf": true
     },
@@ -56665,24 +56653,6 @@
       "name": "KraneShares 90% KWEB Defined Outcome January 2027 ETF",
       "market": "NYSE",
       "isEtf": true
-    },
-    {
-      "ticker": "KCA.U",
-      "name": "Kensington Capital Acquisition Corp. VI New Units, each consisting of one Class A Ordinary Share and three-quarters of one Class 2 Redeemable Warrant",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
-      "ticker": "KCAC.U",
-      "name": "Kensington Capital Acquisition Corp. VI Units, each consisting of one Class A ordinary share, one-quarter of one Class 1 redeemable warrant and three-quarters of one Class 2 redeemable warrant",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
-      "ticker": "KCAC.W",
-      "name": "Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",
-      "market": "NYSE",
-      "isEtf": false
     },
     {
       "ticker": "KCCA",
@@ -62357,6 +62327,18 @@
     {
       "ticker": "NTB",
       "name": "Bank of N.T. Butterfield & Son Limited (The) Voting",
+      "market": "NYSE",
+      "isEtf": false
+    },
+    {
+      "ticker": "NTH",
+      "name": "Nth Cycle Holdings, Inc.",
+      "market": "NYSE",
+      "isEtf": false
+    },
+    {
+      "ticker": "NTH.W",
+      "name": "Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",
       "market": "NYSE",
       "isEtf": false
     },
@@ -68871,6 +68853,12 @@
       "isEtf": true
     },
     {
+      "ticker": "SAMU",
+      "name": "Leverage Shares Samsung Group ETF",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
       "ticker": "SAN",
       "name": "Banco Santander, S.A. Sponsored ADR (Spain)",
       "market": "NYSE",
@@ -70155,12 +70143,6 @@
       "isEtf": true
     },
     {
-      "ticker": "SITC",
-      "name": "SITE Centers Corp.",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
       "ticker": "SITE",
       "name": "SiteOne Landscape Supply, Inc.",
       "market": "NYSE",
@@ -70289,6 +70271,12 @@
     {
       "ticker": "SKF",
       "name": "ProShares UltraShort Financials",
+      "market": "NYSE",
+      "isEtf": true
+    },
+    {
+      "ticker": "SKHH",
+      "name": "Leverage Shares SK Group ETF",
       "market": "NYSE",
       "isEtf": true
     },
@@ -73251,12 +73239,6 @@
       "isEtf": true
     },
     {
-      "ticker": "THNR",
-      "name": "Amplify Weight Loss Drug & Treatment ETF",
-      "market": "NYSE",
-      "isEtf": true
-    },
-    {
       "ticker": "THO",
       "name": "Thor Industries, Inc.",
       "market": "NYSE",
@@ -74921,12 +74903,6 @@
     {
       "ticker": "UDEC",
       "name": "Innovator U.S. Equity Ultra Buffer ETF - December",
-      "market": "NYSE",
-      "isEtf": true
-    },
-    {
-      "ticker": "UDI",
-      "name": "USCF Dividend Income Fund",
       "market": "NYSE",
       "isEtf": true
     },

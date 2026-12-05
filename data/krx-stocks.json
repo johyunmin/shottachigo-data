@@ -1,7 +1,7 @@
 {
-  "basDt": "20261202",
-  "fetchedAt": "2026-12-03T19:49:07.878Z",
-  "count": 4584,
+  "basDt": "20261203",
+  "fetchedAt": "2026-12-05T01:13:01.375Z",
+  "count": 4585,
   "stocks": [
     {
       "ticker": "900110",
@@ -4302,6 +4302,12 @@
     {
       "ticker": "023160",
       "name": "태광",
+      "market": "KOSDAQ",
+      "kind": "stock"
+    },
+    {
+      "ticker": "0231Y0",
+      "name": "신영스팩12호",
       "market": "KOSDAQ",
       "kind": "stock"
     },
