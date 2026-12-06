@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-05T01:13:02.210Z",
-  "count": 13277,
+  "fetchedAt": "2026-12-06T00:25:58.528Z",
+  "count": 13270,
   "stocks": [
     {
       "ticker": "AAAP",
@@ -22072,7 +22072,7 @@
     },
     {
       "ticker": "OPRA",
-      "name": "Opera Limited - American Depositary Shares",
+      "name": "Opera Limited -",
       "market": "NASDAQ",
       "isEtf": false
     },
@@ -34661,42 +34661,6 @@
     {
       "ticker": "AHRT$A",
       "name": "AH Realty Trust, Inc. 6.75% Series A Cumulative Redeemable Perpetual Preferred Stock",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
-      "ticker": "AHT",
-      "name": "Ashford Hospitality Trust Inc",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
-      "ticker": "AHT$D",
-      "name": "Ashford Hospitality Trust Inc 8.45% Series D Cumulative Preferred Stock",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
-      "ticker": "AHT$F",
-      "name": "Ashford Hospitality Trust Inc 7.375% Series F Cumulative Preferred Stock",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
-      "ticker": "AHT$G",
-      "name": "Ashford Hospitality Trust Inc 7.375% Series G Cumulative Preferred Stock",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
-      "ticker": "AHT$H",
-      "name": "Ashford Hospitality Trust Inc 7.50% Series H Cumulative Preferred Stock",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
-      "ticker": "AHT$I",
-      "name": "Ashford Hospitality Trust Inc 7.50% Series I Cumulative Preferred Stock",
       "market": "NYSE",
       "isEtf": false
     },
@@ -55816,7 +55780,7 @@
     },
     {
       "ticker": "JGH",
-      "name": "Nuveen Global High Income Fund Common Shares of Beneficial Interest",
+      "name": "Nuveen Global Credit Income Fund Common Shares of Beneficial Interest",
       "market": "NYSE",
       "isEtf": false
     },
@@ -61077,12 +61041,6 @@
       "isEtf": false
     },
     {
-      "ticker": "MYND",
-      "name": "Mynd.ai, Inc. American Depositary Shares",
-      "market": "NYSE",
-      "isEtf": false
-    },
-    {
       "ticker": "MYO",
       "name": "Myomo Inc.",
       "market": "NYSE",
@@ -61138,7 +61096,7 @@
     },
     {
       "ticker": "NAD",
-      "name": "Nuveen Quality Municipal Income Fund",
+      "name": "Nuveen Municipal Income Fund Shares of Beneficial Interest",
       "market": "NYSE",
       "isEtf": false
     },
@@ -61438,7 +61396,7 @@
     },
     {
       "ticker": "NEA",
-      "name": "Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01",
+      "name": "Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest",
       "market": "NYSE",
       "isEtf": false
     },
@@ -61930,7 +61888,7 @@
     },
     {
       "ticker": "NMI",
-      "name": "Nuveen Municipal Income Fund, Inc.",
+      "name": "Nuveen Municipal High Income Fund, Inc.",
       "market": "NYSE",
       "isEtf": false
     },
@@ -62116,7 +62074,7 @@
     },
     {
       "ticker": "NPCT",
-      "name": "Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest",
+      "name": "Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest",
       "market": "NYSE",
       "isEtf": false
     },
